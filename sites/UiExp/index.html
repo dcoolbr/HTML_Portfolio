@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Experimentation</title>
+    <meta name="description" content="A mockup page for booking musicians and selecting live gig packages.">
+    <link rel="icon" type="image/x-icon" href="../img/D.png">
+    <link rel="stylesheet" href="../mystyle.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+
+
+</head>
+<body>
+    <a class="visually-hidden" href="#main">Skip to main content</a>
+    <header>
+<h1>Sound &amp; Tech Workshop</h1>
+<p><a href="/">Home</a>&#92;Javascript</p>
+    </header>
+    <main id="main">
+            <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+            <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+
+        <p>Sign up for a hands-on class focused on live arrangement, mic placement, and clean session tracking.</p>
+
+        <h2>Class Details</h2>
+        <p>Small groups keep feedback practical so you can build solid habits you can use right away.</p>
+        <img src="../img/guitar_body.jpg" alt="Acoustic guitar body" width="400">
+
+        <h2>Registration</h2>
+        <p>Pick your arrival date, choose how many hours you want to attend, and select your skill level.</p>
+
+        <p>
+            <label for="datepicker">Arrival date:</label>
+            <input type="text" id="datepicker">
+        </p>
+
+            <p><label for="slider">Class length: <span id="length-value">2 hours</span></label></p>
+
+        <div id="slider"></div>
+
+        <p>
+            <label for="skill">Skill level:</label>
+            <select id="skill">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate" selected>Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+        </p>
+    </main>
+    <footer>
+<p><small>All content copyright &copy; 2026, Daniel M. All Rights Reserved.</small></p>
+    </footer>
+    <script>
+            $(function () {
+                $("#datepicker").datepicker();
+
+                $("#slider").slider({
+                    min: 1,
+                    max: 3,
+                    value: 2,
+                    slide: function (event, ui) {
+                        var text = ui.value === 1 ? "1 hour" : ui.value + " hours";
+                        $("#length-value").text(text);
+                    }
+                });
+
+                $("#skill").selectmenu();
+            });
+        </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mockup Page - Forms Project</title>
+    <meta name="description" content="A mockup page for booking musicians and selecting live gig packages.">
+    <link rel="icon" type="image/x-icon" href="../img/D.png">
+    <link rel="stylesheet" href="../mystyle.css">
+</head>
+<body>
+    <a class="visually-hidden" href="#main">Skip to main content</a>
+    <header>
+<h1>Mockup Page</h1>
+<p><a href="/">Home</a>&#92;Mockup</p>
+    </header>
+    <main id="main">
+        <h2>Musician Request Page</h2>
+        <table>
+            <caption>
+                Live Gig Packages
+            </caption>
+            <tr>
+                <th>Package Level</th>
+                <th>Duration</th>
+                <th>Gear</th>
+                <th>Base Rate</th>
+            </tr>
+            <tr>
+                <td>Small Venue</td>
+                <td>1 Hour</td>
+                <td>Acoustic Guitar and Microphone</td>
+                <td>$150</td>
+            </tr>
+            <tr>
+                <td>Private Event</td>
+                <td>2 Hours</td>
+                <td>Full PA System and Amp Setup</td>
+                <td>$275</td>
+            </tr>
+            <tr>
+                <td>Large Venue</td>
+                <td>4 Hours</td>
+                <td>Guitar, Piano, and Customized Setlist</td>
+                <td>$400</td>
+            </tr>
+            <tr>
+                <td>Custom Event</td>
+                <td>8 Hours</td>
+                <td>Instruments, Vocals, and Customized Setlist</td>
+                <td>$1000</td>
+            </tr>
+        </table>
+        <h2>Musician Booking Request Form</h2>
+        <form action="result.html" method="get">
+            <fieldset>
+                <legend>Your Information</legend>
+                    <ul>
+                        <li><label for="form-firstname">First Name:</label> <input type="text" name="firstname" id="form-firstname" placeholder="Enter Your First Name (required)" required></li>
+                        <li><label for="form-lastname">Last Name:</label> <input type="text" name="lastname" id="form-lastname" placeholder="Enter Your Last Name (required)" required></li>
+                        <li><label for="form-email">Email: </label><input type="email" name="email" id="form-email" placeholder="Enter Your Email Address (required)" required></li>
+                        <li><label for="form-date">Date and Time: </label><input type="text" name="date" id="form-date" placeholder="Enter the Date and Time of your event (required)" required></li>
+                        <li><label for="form-comments">Comments: </label><input type="text" name="comments" id="form-comments" placeholder="Enter Any Comments"></li>
+                    </ul>
+                    <p>
+                        <label for="package-sel">Choose a Package: </label>
+                        <select name="package" id="package-sel" size="1">
+                            <option>Small Venue (1 Hr)</option>
+                            <option>Private Event (2 Hrs)</option>
+                            <option>Large Venue (4Hrs)</option>
+                            <option>Custom Event (8Hrs)</option>
+                        </select>
+                    </p>
+                    <p><input type="submit" class="submitbtn" value="Book"></p>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+<p><small>All content copyright &copy; 2026, Daniel M. All Rights Reserved.</small></p>
+    </footer>
+</body>
+</html>

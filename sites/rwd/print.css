@@ -1,0 +1,30 @@
+body {
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, .visually-hidden, footer {
+    display: none;
+}
+
+a:link, a:visited {
+    color: black;
+    text-decoration: underline;
+}
+
+.content_grid {
+    display: block;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    page-break-inside: avoid;
+}
+
+p, h1, h2, h3 {
+    page-break-inside: avoid;
+}
